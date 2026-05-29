@@ -1,0 +1,1 @@
+{"name":"Local: PluseOne","url":"f:\\Workstation\\Python\\PluseOne.py","tests":[{"id":1763569237617,"input":"1\n1 2 3 4","output":"1 2 3 5"},{"id":1763569615618,"input":"1\n9","output":"1 0 "}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"f:\\Workstation\\Python\\PluseOne.py","group":"local","local":true}
